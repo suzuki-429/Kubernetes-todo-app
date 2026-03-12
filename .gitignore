@@ -80,6 +80,7 @@ Thumbs.db
 *.tmp
 *.temp
 .cache/
+.vite
 
 # Personal notes and configs
 notes.md
